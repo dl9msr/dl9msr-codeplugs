@@ -37,6 +37,17 @@ The APRS home position has been set to 0/0 in this public copy.
 
 Plus DMR simplex channels (TG99) and FM simplex 145.500 / 145.550.
 
+## Baofeng GT-3 MkIII (FM only)
+
+The FM channels of this codeplug, for a Baofeng GT-3 MkIII handheld, in `baofeng-gt3-mkiii/`:
+
+- `GT-3_MkIII_CHIRP.img` – CHIRP image (CHIRP model: Baofeng UV-5R)
+- `GT-3_MkIII_channels.csv` – the same channels as CHIRP CSV
+
+Memories 1–13: DB0OZ, DB0WU, DB0HFT, DB0OL, DB0OLD, DB0DEL, DB0XN 70cm, DB0XN 2m, DM0NEY, DB0NEY, DB0BNV, simplex 145.500 and 145.550 (names shortened to 7 characters). Tones and bandwidths as in the table above, power high.
+State: 2026-12-19, written to the radio with CHIRP and verified by read-back.
+DB0OZ and DB0WU need a 1750 Hz tone burst to open.
+
 ## Sources
 
 Repeater data checked on 2026-12-19 against BrandMeister API, RadioID repeater API, DARC Distrikt Nordsee and local club pages, 12db.de, dd1go.de and RepeaterBook. Data can change – check before use. No warranty.
