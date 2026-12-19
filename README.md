@@ -8,6 +8,11 @@ Codeplug for a Retevis RT3S running the OpenGD77 firmware, for the Bremen / Olde
 State: 2026-12-19, written to the radio and verified by read-back.
 The APRS home position has been set to 0/0 in this public copy.
 
+> [!IMPORTANT]
+> **Before use, change the callsign and DMR ID to your own** (CPS: „DMR ID und Rufzeichen“). The codeplug contains DL9MSR's callsign and DMR ID.
+>
+> **Vor der Nutzung unbedingt Rufzeichen und DMR-ID auf die eigenen ändern** (CPS: „DMR ID und Rufzeichen“). Im Codeplug stehen Rufzeichen und DMR-ID von DL9MSR.
+
 ## Repeaters
 
 | Channel | RX / TX (MHz) | Mode | Notes |
