@@ -2,6 +2,7 @@
 
 Codeplug for a Retevis RT3S running the OpenGD77 firmware, for the Bremen / Oldenburg / Delmenhorst area (Germany).
 
+- Radio firmware: OpenGD77 R20260504 (file `OpenMDUV380.zip`), tested on the RT3S
 - `RT3S_OpenGD77.g77` – codeplug file for OpenGD77 CPS (built with CPS R2025.03.23.01)
 - `csv/` – the same codeplug as CSV export (OpenGD77 CPS format, `;`-separated)
 
