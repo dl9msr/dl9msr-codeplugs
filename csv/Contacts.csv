@@ -1,0 +1,31 @@
+Contact Name;ID;ID Type;TS Override
+TG9 Lokal;9;Group;2
+TG920 D-A-CH;920;Group;1
+TG2623 NS/HB;2623;Group;2
+TG91 WW TS1;91;Group;1
+TG92 EU;92;Group;1
+TG262 DE;262;Group;1
+TG2622 HH/SH;2622;Group;2
+TG2624 NRW;2624;Group;2
+TG2626 Hessen;2626;Group;2
+TG2628 Bayern;2628;Group;2
+TG2625 RP;2625;Group;2
+TG2620 SA/MV;2620;Group;2
+TG91 WW TS2;91;Group;2
+AllCall;16777215;AllCall;Disabled
+TG99 Simplex;99;Group;Disabled
+Echo Test;9990;Private;Disabled
+Notfunk EU;9112;Group;1
+TG26200 TAC1;26200;Group;1
+TG26299 TAC2;26299;Group;1
+TG26233 TAC3;26233;Group;1
+TG26266 TAC4;26266;Group;1
+TG2629 SACH/TH;2629;Group;2
+TG2627 BW;2627;Group;2
+TG2621 Berlin;2621;Group;2
+TG26225 SH;26225;Group;2
+Refl 4003 ElbeW;4003;Private;Disabled
+Refl 4000 Trenn;4000;Private;Disabled
+Refl 5000 Status;5000;Private;Disabled
+TG1 Welt;1;Group;1
+TG20 D-A-CH;20;Group;1

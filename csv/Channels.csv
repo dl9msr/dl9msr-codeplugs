@@ -1,0 +1,32 @@
+Channel Number;Channel Name;Channel Type;Rx Frequency;Tx Frequency;Bandwidth (kHz);Colour Code;Timeslot;Contact;TG List;DMR ID;TS1_TA_Tx;TS2_TA_Tx ID;RX Tone;TX Tone;Squelch;Power;Rx Only;Zone Skip;All Skip;TOT;VOX;No Beep;No Eco;APRS;Latitude;Longitude;Use Location
+1;DB0BNV TS1;Digital;	438,51250;	430,91250;;1;1;None;DMRplus TS1;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;53,1729;8,6175;Yes
+2;DB0BNV Refl 4003;Digital;	438,51250;	430,91250;;1;2;TG9 Lokal;DMRplus TS2;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;53,1729;8,6175;Yes
+3;DB0BNV DMR;Digital;	438,51250;	430,91250;;1;1;TG262 DE;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;53,1729;8,6175;Yes
+4;DB0DEL DMR;Digital;	439,92500;	430,52500;;2;1;TG262 DE;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;53,0489;8,6197;Yes
+5;DB0OL DMR;Digital;	438,37500;	430,77500;;1;1;TG262 DE;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+6;DB0OZ DMR;Digital;	438,32500;	430,72500;;1;1;TG262 DE;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+7;DB0XN DMR;Digital;	438,55000;	430,95000;;1;1;TG26225 SH;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;54,644;8,9443;Yes
+8;DB0DEL FM 70cm;Analogue;	439,00000;	431,40000;25;;;;;;;;None;123,0;Disabled;P8;No;No;No;0;Off;No;No;None;0;0;No
+9;DB0HFT FM 70cm;Analogue;	438,87500;	431,27500;25;;;;;;;;None;74,4;Disabled;P8;No;No;No;0;Off;No;No;None;53,0702;8,7942;No
+10;DB0OZ FM 70cm;Analogue;	438,82500;	431,22500;25;;;;;;;;None;None;Disabled;P8;No;No;No;0;Off;No;No;None;53,0954;8,7913;Yes
+11;DB0XN FM 70cm;Analogue;	438,95000;	431,35000;25;;;;;;;;None;67,0;Disabled;P8;No;No;No;0;Off;No;No;None;54,644;8,9443;Yes
+12;DB0OL FM 70cm;Analogue;	438,65000;	431,05000;25;;;;;;;;None;123,0;Disabled;P8;No;No;No;0;Off;No;No;None;0;0;No
+13;DB0WU FM 2m;Analogue;	145,62500;	145,02500;25;;;;;;;;None;None;Disabled;P8;No;No;No;0;Off;No;No;None;53,0825;8,8114;Yes
+14;DB0XN FM 2m;Analogue;	145,67500;	145,07500;25;;;;;;;;None;None;Disabled;P8;No;No;No;0;Off;No;No;None;54,644;8,9443;Yes
+15;VHF 145,500;Analogue;	145,50000;	145,50000;12,5;;;;;;;;None;None;Disabled;P8;No;No;No;0;Off;No;No;None;0;0;No
+16;VHF 145,550;Analogue;	145,55000;	145,55000;12,5;;;;;;;;None;None;Disabled;P8;No;No;No;0;Off;No;No;None;0;0;No
+17;VHF DMR Call;Digital;	145,37500;	145,37500;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+18;UHF DMRCall U276;Digital;	433,45000;	433,45000;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+19;UHF DMRSimp U289;Digital;	433,61250;	433,61250;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+20;UHF DMRSimp U290;Digital;	433,62500;	433,62500;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+21;UHF DMRSimp U291;Digital;	433,63750;	433,63750;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+22;UHF DMRSimp U292;Digital;	433,65000;	433,65000;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+23;UHF DMRSimp U293;Digital;	433,66250;	433,66250;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+24;UHF DMRSimp U294;Digital;	433,67500;	433,67500;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+25;UHF DMRSimp U295;Digital;	433,68750;	433,68750;;1;1;TG99 Simplex;None;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+26;DM0NEY FM 70cm;Analogue;	439,10000;	431,50000;25;;;;;;;;123,0;123,0;Disabled;P8;No;No;No;0;Off;No;No;None;0;0;No
+27;DB0NEY FM 2m;Analogue;	145,65000;	145,05000;12,5;;;;;;;;123,0;123,0;Disabled;P8;No;No;No;0;Off;No;No;None;0;0;No
+28;DB0BNV FM 70cm;Analogue;	438,72500;	431,12500;25;;;;;;;;None;None;Disabled;P8;No;No;No;0;Off;No;No;None;53,1729;8,6175;Yes
+29;DB0OL Refl 4003;Digital;	438,37500;	430,77500;;1;2;TG9 Lokal;DMRplus TS2;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+30;DB0OZ Refl 4003;Digital;	438,32500;	430,72500;;1;2;TG9 Lokal;DMRplus TS2;None;Off;Off;;;;P8;No;No;No;0;Off;No;No;None;0;0;No
+31;DB0OLD FM 2m;Analogue;	145,61250;	145,01250;12,5;;;;;;;;None;123,0;Disabled;P8;No;No;No;0;Off;No;No;None;0;0;No
