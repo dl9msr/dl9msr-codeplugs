@@ -1,6 +1,11 @@
-# RT3S OpenGD77 Codeplug (DL9MSR)
+# DL9MSR Codeplugs
 
-Codeplug for a Retevis RT3S running the OpenGD77 firmware, for the Bremen / Oldenburg / Delmenhorst area (Germany).
+Codeplugs for the Bremen / Oldenburg / Delmenhorst area (Germany):
+
+- **Retevis RT3S** with OpenGD77 firmware (DMR + FM): see below, files in `csv/`
+- **Baofeng GT-3 MkIII** (FM only, CHIRP): see [Baofeng GT-3 MkIII](#baofeng-gt-3-mkiii-fm-only), files in `baofeng-gt3-mkiii/`
+
+## Retevis RT3S (OpenGD77)
 
 - Radio firmware: OpenGD77 R20260504 (file `OpenMDUV380.zip`), tested on the RT3S
 - `RT3S_OpenGD77.g77` – codeplug file for OpenGD77 CPS (built with CPS R2025.03.23.01)
