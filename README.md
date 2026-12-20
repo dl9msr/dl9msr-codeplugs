@@ -46,7 +46,7 @@ The FM channels of this codeplug, for a Baofeng GT-3 MkIII handheld, in `baofeng
 
 Memories 1–13: DB0OZ, DB0WU, DB0HFT, DB0OL, DB0OLD, DB0DEL, DB0XN 70cm, DB0XN 2m, DM0NEY, DB0NEY, DB0BNV, simplex 145.500 and 145.550 (names shortened to 7 characters). Tones and bandwidths as in the table above, power high.
 State: 2026-12-19, written to the radio with CHIRP and verified by read-back.
-DB0OZ and DB0WU need a 1750 Hz tone burst to open.
+DB0OZ and DB0WU need a 1750 Hz tone burst to open. On the GT-3 MkIII, hold PTT and press **A/B** (PTT + CALL sends a lower tone and does not open the repeaters). On the RT3S (OpenGD77): PTT + SK2.
 
 ## Sources
 
